@@ -388,6 +388,7 @@
 <rect x="1033" y="163" width="16" height="16" rx="3" fill="#ffcecc"><title>2026-12-22 · 8</title></rect>
 <rect x="1033" y="182" width="16" height="16" rx="3" fill="#6545a2"><title>2026-12-23 · 2</title></rect>
 <rect x="1033" y="201" width="16" height="16" rx="3" fill="#33294d"><title>2026-12-24 · 0</title></rect>
-<text x="45" y="295" font-size="16" font-weight="600" fill="#d1c3ec" font-family="monospace">2025-12-21  →  2026-12-24</text>
+<rect x="1033" y="220" width="16" height="16" rx="3" fill="#33294d"><title>2026-12-25 · 0</title></rect>
+<text x="45" y="295" font-size="16" font-weight="600" fill="#d1c3ec" font-family="monospace">2025-12-21  →  2026-12-25</text>
 <text x="825" y="295" font-size="16" font-weight="600" fill="#d1c3ec" font-family="monospace">GITHUB  /  ACTIVITY</text>
 </svg>
